@@ -1,0 +1,300 @@
+:root {
+  color: #17202a;
+  background: #edf1f5;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.dashboard {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.eyebrow,
+.label {
+  margin: 0 0 6px;
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.05;
+}
+
+.status-pill,
+.result-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 6px;
+  background: #e7f6f1;
+  color: #0f766e;
+  border: 1px solid #a7dcca;
+  font-weight: 800;
+}
+
+.error-pill {
+  background: #fff1f0;
+  color: #b42318;
+  border-color: #f5b5ae;
+}
+
+.video-panel {
+  position: relative;
+  overflow: hidden;
+  background: #101820;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 20px 50px rgba(23, 32, 42, 0.08);
+}
+
+.video-feed {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.capture-canvas {
+  display: none;
+}
+
+.detection-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.detection-box {
+  position: absolute;
+  border: 2px solid #facc15;
+  box-shadow: 0 0 0 1px rgba(16, 24, 32, 0.35);
+}
+
+.detection-box span {
+  position: absolute;
+  left: -2px;
+  top: -30px;
+  max-width: 240px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #facc15;
+  color: #101820;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.camera-debug {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(16, 24, 32, 0.78);
+  color: #f8fafc;
+  font-size: 12px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.video-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  color: #f8fafc;
+  font-weight: 800;
+  text-align: center;
+}
+
+.result-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.result-panel > div {
+  background: #ffffff;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.result-panel strong {
+  display: block;
+  font-size: clamp(34px, 6vw, 64px);
+  line-height: 1;
+}
+
+.result-status {
+  background: #f3f6f9;
+  color: #64748b;
+  border-color: #d9e1ea;
+  font-size: clamp(24px, 4vw, 40px);
+}
+
+.result-status.success {
+  background: #e7f6f1;
+  color: #0f766e;
+  border-color: #a7dcca;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.tab-button,
+.admin-submit,
+.admin-refresh,
+.delete-button {
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.tab-button {
+  background: #ffffff;
+  color: #17202a;
+  border-color: #d9e1ea;
+}
+
+.tab-button.active {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+
+.admin-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-card,
+.admin-table-card {
+  background: #ffffff;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.admin-form {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #d9e1ea;
+  font-size: 15px;
+}
+
+.admin-submit {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+
+.admin-refresh {
+  background: #f3f4f6;
+  color: #17202a;
+  border-color: #d9e1ea;
+}
+
+.admin-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #e2e8f0;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #f8fafc;
+}
+
+.delete-button {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.admin-message {
+  min-height: 24px;
+  font-size: 14px;
+  color: #0f766e;
+}
+
+.admin-message.error {
+  color: #b91c1c;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .topbar,
+  .result-panel {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .topbar {
+    display: grid;
+  }
+}

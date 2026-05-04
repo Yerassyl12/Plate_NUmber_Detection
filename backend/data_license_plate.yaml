@@ -1,0 +1,5 @@
+train: ./roboflow/train/images
+val: ./roboflow/valid/images
+nc: 1
+names:
+  0: plate

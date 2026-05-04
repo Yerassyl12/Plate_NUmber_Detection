@@ -1,0 +1,4 @@
+train: ./ufpr/training/images
+val: ./ufpr/validation/images
+nc: 1
+names: ['plate']
